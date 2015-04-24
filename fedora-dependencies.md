@@ -24,6 +24,7 @@ gdbm-devel
 libfplll-devel
 flint-devel
 pari-devel
+libatomic-ops-dev
 (gc-devel)
 (linbox-devel)
 (factory-devel)
