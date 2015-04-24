@@ -1,5 +1,16 @@
 ```
+gmp-devel
+mpir-devel
+ncurses-devel
+boost-devel
+gcc-gfortran
+byacc 
+flex
+libxml2-devel
+
 glpk-devel
+cddlib-devel
+mpfr-devel
 readline-devel
 lrslib-devel
 gtest-devel
@@ -14,4 +25,9 @@ libfplll-devel
 flint-devel
 pari-devel
 (gc-devel)
+(linbox-devel)
+(factory-devel)
+(givaro-devel)
+(lapack-devel)
+(fflas-ffpack-devel)
 ```
