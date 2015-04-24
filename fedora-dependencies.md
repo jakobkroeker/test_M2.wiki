@@ -1,0 +1,17 @@
+```
+glpk-devel
+readline-devel
+lrslib-devel
+gtest-devel
+libmpc-devel
+frobby
+gfan
+polymake-devel
+qd-devel
+4ti2-devel
+gdbm-devel
+libfplll-devel
+flint-devel
+pari-devel
+(gc-devel)
+```
