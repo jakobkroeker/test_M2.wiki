@@ -4,7 +4,7 @@ mpir-devel
 ncurses-devel
 boost-devel
 gcc-gfortran
-byacc 
+bison 
 flex
 libxml2-devel
 
