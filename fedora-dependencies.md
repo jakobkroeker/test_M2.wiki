@@ -1,4 +1,6 @@
 ```
+patch
+gcc-c++
 gmp-devel
 mpir-devel
 ncurses-devel
