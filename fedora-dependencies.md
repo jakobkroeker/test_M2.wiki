@@ -1,5 +1,6 @@
 ```
 patch
+libtool
 gcc-c++
 gmp-devel
 mpir-devel
