@@ -1,5 +1,6 @@
 ```
 fakeroot
+rpmbuild
 patch
 libtool
 gcc-c++
