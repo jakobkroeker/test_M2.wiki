@@ -1,6 +1,7 @@
 ```
-fakeroot
-rpm-build
+fakeroot (scripts do not complain in case it is missing)
+rpm-build (scripts do not complain)
+rpm-sign (scripts do not complain)
 patch
 libtool
 gcc-c++
