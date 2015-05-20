@@ -10,3 +10,4 @@ build-essential
 ncurses-dev
 libxml2-dev
 zlibg1-dev
+lzma-dev
